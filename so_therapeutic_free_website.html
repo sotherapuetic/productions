@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>So Therapeutic</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0d0d0d; color: white; scroll-behavior: smooth; }
+    header { background: black; padding: 20px; text-align: center; }
+    header img { max-width: 120px; display:block; margin: 0 auto 10px; }
+    header h1 { color: orange; margin: 0; }
+    nav { text-align: center; background: #111; padding: 10px; position: sticky; top: 0; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; }
+    section { padding: 50px 20px; max-width: 1100px; margin: auto; }
+    .services, .pricing, .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #1a1a1a; padding: 20px; border-radius: 12px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .price { color: orange; font-size: 22px; }
+    .gallery img { width: 100%; border-radius: 12px; transition: transform 0.3s; }
+    .gallery img:hover { transform: scale(1.05); }
+    .btn { display: inline-block; padding: 12px 20px; background: orange; color: black; border-radius: 8px; text-decoration: none; margin-top: 10px; }
+    .socials a { margin: 10px; display: inline-block; }
+    footer { text-align: center; padding: 20px; background: black; }
+
+    /* WhatsApp Floating Button */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50px;
+      font-size: 18px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="So Therapeutic Logo">
+  <h1>SO_THERAPEUTIC</h1>
+  <p>Capture. Create. Connect.</p>
+  <a class="btn" href="https://wa.me/27678600321" target="_blank">Book Now</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    So Therapeutic is a creative production company established in 2023, specializing in high-quality photography and videography.
+    We believe in the power of visual storytelling to inspire, connect, and heal.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Photography</h3>
+      <p>Portraits, events, lifestyle, commercial, and product photography.</p>
+    </div>
+    <div class="card">
+      <h3>Videography</h3>
+      <p>Event coverage, promo videos, music videos, and corporate content.</p>
+    </div>
+    <div class="card">
+      <h3>Post-Production</h3>
+      <p>Editing, color grading, and sound design.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Matric Dance / Wedding Packages</h2>
+  <div class="pricing">
+    <div class="card">
+      <h3>BASIC</h3>
+      <p class="price">R3200</p>
+      <ul>
+        <li>8 hour shoot</li>
+        <li>2 cameramen</li>
+        <li>Unlimited digital pictures</li>
+        <li>30 edited pictures</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>STANDARD</h3>
+      <p class="price">R4000</p>
+      <ul>
+        <li>8 hour shoot</li>
+        <li>2 cameramen</li>
+        <li>Photos + 2hr video</li>
+        <li>Unlimited pictures</li>
+        <li>40 edited pictures</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>PREMIUM</h3>
+      <p class="price">R5000</p>
+      <ul>
+        <li>8 hour shoot</li>
+        <li>3 cameramen</li>
+        <li>Photos + 2hr video</li>
+        <li>Unlimited pictures</li>
+        <li>A2 framed portrait</li>
+        <li>50 edited pictures</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Work sample">
+    <img src="photo2.jpg" alt="Work sample">
+    <img src="photo3.jpg" alt="Work sample">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email:sotherapueticproductions@gmai.com</p>
+  <p>Phone: +27 67 860 0321</p>
+
+  <div class="socials">
+    <a class="btn" href="https://www.instagram.com/so_therapeutic?igsh=cDNjdGxzMXNxenZ4" target="_blank">Instagram</a>
+    <a class="btn" href="https://www.tiktok.com/@so_therapuetic?_r=1&_t=ZS-95N3VNbD6JE" target="_blank">TikTok</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 So Therapeutic</p>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a class="whatsapp-btn" href="https://wa.me/27678600321" target="_blank">Chat</a>
+
+</body>
+</html>
